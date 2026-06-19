@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="黄宽的个人作品集 — 全栈/后端/前端/移动端应用开发者，桂林电子科技大学软件工程专业">
+  <meta name="keywords" content="黄宽, portfolio, 全栈开发, Flask, Spring Boot, Vue3, React Native">
+  <meta name="theme-color" content="#0f172a">
+  <title>黄宽 — 个人作品集</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== Navigation ===== -->
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="#hero" class="nav-logo" aria-label="回到首页">黄宽<span>.</span></a>
+    <ul class="nav-links" id="site-nav">
+      <li><a href="#about">关于</a></li>
+      <li><a href="#projects">项目</a></li>
+      <li><a href="#tech">技术栈</a></li>
+      <li><a href="#blog">博客</a></li>
+      <li><a href="#resume">简历</a></li>
+      <li><a href="#contact">联系</a></li>
+    </ul>
+    <button class="nav-toggle" type="button" aria-label="打开菜单" aria-controls="site-nav" aria-expanded="false">
+      <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ===== Hero ===== -->
+<section class="hero" id="hero">
+  <div class="hero-content">
+    <div class="hero-avatar">黄</div>
+    <h1>黄宽</h1>
+    <p class="hero-tagline">全栈 / 后端 / 前端 / 移动端应用开发<br>关注分布式系统与国际化智能应用</p>
+    <div class="hero-tags">
+      <span class="tag">Python · Flask</span>
+      <span class="tag">Java · Spring Boot</span>
+      <span class="tag">Vue 3</span>
+      <span class="tag">React Native</span>
+      <span class="tag">MySQL · Redis</span>
+      <span class="tag">OCR · NLP</span>
+    </div>
+    <div class="hero-actions">
+      <a href="#projects" class="btn btn-primary">查看项目 ↓</a>
+      <a href="#contact" class="btn btn-outline">联系我</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== About ===== -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-header">
+      <h2>关于我</h2>
+      <div class="section-divider"></div>
+    </div>
+    <div class="about-grid">
+      <div class="about-card">
+        <h3>基本信息</h3>
+        <ul>
+          <li><strong>姓名：</strong>黄宽</li>
+          <li><strong>学校：</strong>桂林电子科技大学</li>
+          <li><strong>专业：</strong>软件工程（本科）</li>
+          <li><strong>年级：</strong>2022 级</li>
+          <li><strong>邮箱：</strong>1057498465@qq.com</li>
+        </ul>
+      </div>
+      <div class="about-card">
+        <h3>个人介绍</h3>
+        <p class="about-text">
+          一名热爱技术的全栈方向开发者，专注于后端服务架构设计与跨平台应用开发。
+          在校期间主导完成了<strong>东盟多语种文本智能翻译系统</strong>，从需求分析、架构设计到前后端开发与部署上线全程独立负责。
+          技术栈覆盖 Python（Flask）、Java（Spring Boot）、Vue 3、React Native（Expo），以及 MySQL、Redis、MinIO 等常用中间件。
+          注重代码质量与工程规范，善于通过技术手段解决实际问题。
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Projects ===== -->
+<section class="section section-alt" id="projects">
+  <div class="container">
+    <div class="section-header">
+      <h2>核心项目</h2>
+      <p>每个项目都体现了我在不同技术方向上的实践与思考</p>
+      <div class="section-divider"></div>
+    </div>
+    <div class="projects-grid">
+
+      <!-- Featured Project -->
+      <article class="project-card featured">
+        <span class="project-label">★ 主打项目</span>
+        <h3>东盟多语种文本智能翻译系统</h3>
+        <p class="project-desc">
+          面向东盟十国语言的中英文智能翻译平台，支持文本、图片 OCR、文档异步翻译，内置术语库管理与译文质量评估闭环。
+          涵盖 Flask 后端 API、Vue 3 Web 前端、React Native 移动端三端协同。
+        </p>
+        <div class="project-details">
+          <div class="project-detail-item">
+            <div class="detail-label">问题场景</div>
+            <div class="detail-value">东盟多语种翻译需求分散，缺乏一站式智能翻译工作台</div>
+          </div>
+          <div class="project-detail-item">
+            <div class="detail-label">技术方案</div>
+            <div class="detail-value">Flask 应用工厂 + 分层架构，JWT 鉴权，NLLB/mT5 模型，Tesseract OCR，MinIO 对象存储</div>
+          </div>
+          <div class="project-detail-item">
+            <div class="detail-label">个人职责</div>
+            <div class="detail-value">后端架构设计（应用工厂 + 分层 models/routes/services）、JWT 鉴权与用户数据隔离、20+ RESTful API、异步文档处理管道（Word/PDF/TXT）、移动端翻译工作台</div>
+          </div>
+          <div class="project-detail-item">
+            <div class="detail-label">成果亮点</div>
+            <div class="detail-value">译文质量评估闭环（术语一致性、源语残留、模型异常标记、长度比、格式保护），一键优化功能，术语库/短语本/历史记录，三端覆盖（Flask + Vue 3 + React Native）</div>
+          </div>
+        </div>
+        <div class="tech-tags">
+          <span class="tech-tag">Flask</span>
+          <span class="tech-tag">Python</span>
+          <span class="tech-tag">Flask-SQLAlchemy</span>
+          <span class="tech-tag">Flask-JWT</span>
+          <span class="tech-tag">MySQL</span>
+          <span class="tech-tag">Redis</span>
+          <span class="tech-tag">MinIO</span>
+          <span class="tech-tag">Tesseract OCR</span>
+          <span class="tech-tag">NLLB</span>
+          <span class="tech-tag">mT5</span>
+          <span class="tech-tag">Vue 3</span>
+          <span class="tech-tag">React Native</span>
+          <span class="tech-tag">Expo</span>
+        </div>
+        <a href="https://github.com/zhangqiling1111/translate" target="_blank" rel="noopener" class="project-link">GitHub 仓库 →</a>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="project-card">
+        <span class="project-label">后端</span>
+        <h3>个人理财系统后端</h3>
+        <p class="project-desc">
+          基于 Spring Boot 的个人财务管理后端服务，支持收支记录、分类管理、数据统计与可视化报表。
+          采用 RBAC 权限模型，实现用户数据隔离。
+        </p>
+        <div class="project-details">
+          <div class="project-detail-item">
+            <div class="detail-label">技术方案</div>
+            <div class="detail-value">Spring Boot + MyBatis-Plus + MySQL，JWT 鉴权，RBAC 权限模型</div>
+          </div>
+          <div class="project-detail-item">
+            <div class="detail-label">个人职责</div>
+            <div class="detail-value">Controller-Service-Repository 分层架构设计、实体模型设计（User/Account/Category/Transaction/LoanRecord）、JWT 鉴权与密码加密、策略模式（统计模块）+ 观察者模式（贷款提醒）</div>
+          </div>
+          <div class="project-detail-item">
+            <div class="detail-label">成果亮点</div>
+            <div class="detail-value">覆盖账户管理/交易记录/贷款/统计分析完整业务闭环，EasyExcel 数据导出，建立完整后端工程结构</div>
+          </div>
+        </div>
+        <div class="tech-tags">
+          <span class="tech-tag">Spring Boot</span>
+          <span class="tech-tag">Spring Data JPA</span>
+          <span class="tech-tag">MySQL</span>
+          <span class="tech-tag">Redis</span>
+          <span class="tech-tag">JWT</span>
+          <span class="tech-tag">Spring Security</span>
+          <span class="tech-tag">EasyExcel</span>
+        </div>
+      </article>
+
+      <!-- Project 3 -->
+      <article class="project-card">
+        <span class="project-label">全栈</span>
+        <h3>流浪动物救助中心</h3>
+        <p class="project-desc">
+          面向流浪动物领养的信息展示与管理平台，包含动物档案、领养申请、公告发布等功能模块。
+          前后端分离架构，注重用户体验与信息管理效率。
+        </p>
+        <div class="project-details">
+          <div class="project-detail-item">
+            <div class="detail-label">技术方案</div>
+            <div class="detail-value">Spring Boot 后端 + Vue 3 前端，RESTful API，富文本编辑器</div>
+          </div>
+          <div class="project-detail-item">
+            <div class="detail-label">个人职责</div>
+            <div class="detail-value">12+ 可复用组件设计（减少代码量 35%）、三态领养流程（审核/通过/拒绝，缩短 30% 审核周期）、图片上传管理、懒加载优化首屏从 2.5s 降至 1.8s</div>
+          </div>
+          <div class="project-detail-item">
+            <div class="detail-label">成果亮点</div>
+            <div class="detail-value">20+ 功能交付，100% 测试覆盖，获课程比赛「最佳交互奖」</div>
+          </div>
+        </div>
+        <div class="tech-tags">
+          <span class="tech-tag">Spring Boot</span>
+          <span class="tech-tag">Vue 3</span>
+          <span class="tech-tag">MySQL</span>
+          <span class="tech-tag">MinIO</span>
+        </div>
+      </article>
+
+      <!-- Project 4 -->
+      <article class="project-card">
+        <span class="project-label">后端</span>
+        <h3>在线秒杀系统</h3>
+        <p class="project-desc">
+          高并发场景下的秒杀系统设计，重点解决超卖、库存一致性、限流降级等问题。
+          通过 Redis 预减库存 + 消息队列异步下单的架构模式提升系统吞吐。
+        </p>
+        <div class="project-details">
+          <div class="project-detail-item">
+            <div class="detail-label">技术方案</div>
+            <div class="detail-value">Spring Boot + Redis 预减库存 + RabbitMQ 异步削峰 + 分布式锁</div>
+          </div>
+          <div class="project-detail-item">
+            <div class="detail-label">个人职责</div>
+            <div class="detail-value">8+ 可复用组件（代码复用率提升 40%）、核心秒杀流程、库存扣减策略（Redis 预减 + 分布式锁）、限流与熔断机制、前端状态管理（Pinia）</div>
+          </div>
+          <div class="project-detail-item">
+            <div class="detail-label">成果亮点</div>
+            <div class="detail-value">120+ 测试用例通过零失误，并发成功率从 85% 提升至 99%</div>
+          </div>
+        </div>
+        <div class="tech-tags">
+          <span class="tech-tag">Spring Boot</span>
+          <span class="tech-tag">Redis</span>
+          <span class="tech-tag">RabbitMQ</span>
+          <span class="tech-tag">分布式锁</span>
+          <span class="tech-tag">限流</span>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== Tech Stack ===== -->
+<section class="section" id="tech">
+  <div class="container">
+    <div class="section-header">
+      <h2>技术栈</h2>
+      <p>在日常项目中实际使用并持续精进的技术</p>
+      <div class="section-divider"></div>
+    </div>
+    <div class="tech-categories">
+      <div class="tech-category">
+        <h3>🐍 后端开发</h3>
+        <div class="tech-items">
+          <span class="tech-item">Flask</span>
+          <span class="tech-item">Spring Boot</span>
+          <span class="tech-item">Spring Data JPA</span>
+          <span class="tech-item">Flask-SQLAlchemy</span>
+          <span class="tech-item">Flask-JWT-Extended</span>
+          <span class="tech-item">Spring Security</span>
+          <span class="tech-item">RESTful API</span>
+          <span class="tech-item">JWT</span>
+          <span class="tech-item">RBAC</span>
+        </div>
+      </div>
+      <div class="tech-category">
+        <h3>🎨 前端开发</h3>
+        <div class="tech-items">
+          <span class="tech-item">Vue 3</span>
+          <span class="tech-item">React Native</span>
+          <span class="tech-item">Expo</span>
+          <span class="tech-item">React Navigation</span>
+          <span class="tech-item">HTML / CSS</span>
+          <span class="tech-item">JavaScript</span>
+          <span class="tech-item">TypeScript</span>
+          <span class="tech-item">Axios</span>
+          <span class="tech-item">Pinia</span>
+          <span class="tech-item">ECharts</span>
+        </div>
+      </div>
+      <div class="tech-category">
+        <h3>🗄️ 数据库 & 存储</h3>
+        <div class="tech-items">
+          <span class="tech-item">MySQL</span>
+          <span class="tech-item">Redis</span>
+          <span class="tech-item">MinIO</span>
+          <span class="tech-item">Tesseract OCR</span>
+          <span class="tech-item">语音识别</span>
+          <span class="tech-item">语音合成</span>
+        </div>
+      </div>
+      <div class="tech-category">
+        <h3>🤖 AI & NLP</h3>
+        <div class="tech-items">
+          <span class="tech-item">NLLB</span>
+          <span class="tech-item">mT5</span>
+          <span class="tech-item">术语库管理</span>
+          <span class="tech-item">译文质量评估</span>
+          <span class="tech-item">BLEU / COMET</span>
+          <span class="tech-item">OCR 集成</span>
+        </div>
+      </div>
+      <div class="tech-category">
+        <h3>⚙️ 工程工具</h3>
+        <div class="tech-items">
+          <span class="tech-item">Git</span>
+          <span class="tech-item">Maven</span>
+          <span class="tech-item">RabbitMQ</span>
+          <span class="tech-item">Linux</span>
+          <span class="tech-item">Docker</span>
+          <span class="tech-item">Expo SecureStore</span>
+          <span class="tech-item">APM 监控</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Blog ===== -->
+<section class="section section-alt" id="blog">
+  <div class="container">
+    <div class="section-header">
+      <h2>博客文章</h2>
+      <p>项目复盘与技术思考</p>
+      <div class="section-divider"></div>
+    </div>
+    <div class="blog-list">
+
+      <article class="blog-item" data-blog="1">
+        <div class="blog-item-header">
+          <span class="blog-date">架构复盘</span>
+        </div>
+        <h3 class="blog-title">Flask 应用工厂模式与分层架构实践</h3>
+        <div class="blog-item-content">
+          <p>从 0 到 1 搭建翻译系统后端时，为什么选择应用工厂模式？如何在大型项目中保持代码的可维护性与可扩展性？本文分享分层架构的设计思路与踩坑记录。</p>
+          <h4>为什么选择应用工厂？</h4>
+          <p>应用工厂模式将 app 实例化与配置解耦，使得不同环境（开发/测试/生产）可以复用同一套代码结构。在翻译系统中，我通过 factory.create_app(config) 的方式管理多个配置类，避免全局 app 实例带来的循环导入问题。</p>
+          <h4>分层架构设计</h4>
+          <p>将后端分为 models（数据模型）、routes（路由定义）、services（业务逻辑）三层。路由层只负责接收请求和返回响应，不直接操作数据库；services 层封装所有业务逻辑；models 层定义 ORM 模型。这种分层使得代码可测试性大幅提升。</p>
+          <p><a href="#" class="blog-more-link">阅读全文 →</a></p>
+        </div>
+      </article>
+
+      <article class="blog-item" data-blog="2">
+        <div class="blog-item-header">
+          <span class="blog-date">质量评估</span>
+        </div>
+        <h3 class="blog-title">翻译质量评估闭环：从 BLEU 到人工反馈</h3>
+        <div class="blog-item-content">
+          <p>如何构建一个可持续优化的翻译质量评估体系？结合 BLEU/COMET 自动指标与用户反馈数据，形成从评估到优化的完整闭环。</p>
+          <h4>自动评估指标</h4>
+          <p>我们使用 BLEU 作为基础指标评估模型输出与参考译文的一致性，同时引入 COMET 基于语义理解进行更精准的质量打分。对于东盟多语种场景，BLEU 在低资源语言上表现有限，因此 COMET 的作用更加关键。</p>
+          <h4>用户反馈闭环</h4>
+          <p>在翻译结果页面提供"翻译好/不好"的评分按钮，用户标记质量不佳的译文会进入人工审核队列。审核确认后的样本会被收集到优化语料库，用于模型微调。这套闭环使翻译质量持续迭代提升。</p>
+          <p><a href="#" class="blog-more-link">阅读全文 →</a></p>
+        </div>
+      </article>
+
+      <article class="blog-item" data-blog="3">
+        <div class="blog-item-header">
+          <span class="blog-date">移动端</span>
+        </div>
+        <h3 class="blog-title">React Native 翻译工作台：移动端翻译体验设计</h3>
+        <div class="blog-item-content">
+          <p>在手机上做翻译工具有哪些独特的 UX 挑战？图片拍照翻译、离线术语库、手势操作——分享 React Native + Expo 的移动端翻译实践。</p>
+          <h4>多模态输入</h4>
+          <p>移动端翻译的优势在于可以调用摄像头、麦克风和相册。我们通过 Expo Camera 实现拍照翻译，Expo Speech 实现翻译结果语音播放，@react-native-voice/voice 实现语音输入。三种输入方式覆盖了不同场景下的翻译需求。</p>
+          <h4>移动端架构</h4>
+          <p>使用 Expo + TypeScript 技术栈，React Navigation 管理多标签页导航（翻译工作台、文档翻译、术语库、短语本、历史记录）。通过统一 Axios 实例封装 JWT 令牌存储与自动 401 处理，确保 API 调用的安全性和稳定性。</p>
+          <p><a href="#" class="blog-more-link">阅读全文 →</a></p>
+        </div>
+      </article>
+
+      <article class="blog-item" data-blog="4">
+        <div class="blog-item-header">
+          <span class="blog-date">后端架构</span>
+        </div>
+        <h3 class="blog-title">异步文档翻译与权限系统设计</h3>
+        <div class="blog-item-content">
+          <p>大文件翻译如何不阻塞用户？通过消息队列异步处理文档翻译任务，配合 JWT 鉴权与用户数据隔离，构建可靠的后台服务。</p>
+          <h4>异步文档处理</h4>
+          <p>Word/PDF 文档翻译需要文件下载、格式解析、内容提取、翻译、格式重组、上传多个步骤。我们采用 RabbitMQ 异步队列，用户上传文档后任务入队，后台 Worker 消费任务并逐步更新翻译进度，用户通过轮询或 WebSocket 获取状态。</p>
+          <h4>权限与数据隔离</h4>
+          <p>基于 JWT + RBAC 实现角色权限控制。翻译系统的数据模型天然按用户隔离：每个用户的术语库、短语本、翻译历史互不干扰。在 API 层面，通过 SQLAlchemy 的 query.filter(User.id == current_user.id) 实现数据级隔离。</p>
+          <p><a href="#" class="blog-more-link">阅读全文 →</a></p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== Resume ===== -->
+<section class="section" id="resume">
+  <div class="container">
+    <div class="section-header">
+      <h2>简历</h2>
+      <p>教育背景 · 技能 · 奖项</p>
+      <div class="section-divider"></div>
+    </div>
+
+    <div class="about-grid">
+      <div>
+        <div class="resume-section">
+          <h3>教育经历</h3>
+          <ul class="resume-list">
+            <li><strong>桂林电子科技大学</strong> — 软件工程 · 本科（2022 – 2026）</li>
+            <li>核心课程：数据结构、算法设计、操作系统、计算机网络、Web 开发技术</li>
+            <li>英语四级（CET-4），2025</li>
+          </ul>
+        </div>
+
+        <div class="resume-section">
+          <h3>技能概览</h3>
+          <ul class="resume-list">
+            <li><strong>掌握：</strong>Python（Flask）、Java（Spring Boot）、MySQL 数据库设计</li>
+            <li><strong>掌握：</strong>HTML / CSS、JavaScript、RESTful API 设计</li>
+            <li><strong>熟悉：</strong>Vue 3 前端框架、React Native（Expo）移动端开发</li>
+            <li><strong>熟悉：</strong>Redis 缓存策略、JWT 鉴权、MinIO 对象存储</li>
+            <li><strong>了解：</strong>Tesseract OCR、NLLB/mT5 翻译模型集成</li>
+          </ul>
+        </div>
+      </div>
+
+      <div>
+        <div class="resume-section">
+          <h3>奖项荣誉</h3>
+          <div class="awards-grid">
+            <div class="award-item">
+              <strong>2025 离散结构建模竞赛</strong>
+              三等奖
+            </div>
+            <div class="award-item">
+              <strong>英语四级（CET-4）</strong>
+              2025
+            </div>
+          </div>
+        </div>
+
+        <div class="resume-section">
+          <h3>自我介绍</h3>
+          <p class="about-text">
+            具备全栈开发视野，能独立完成从后端 API 设计到前端展示的完整功能交付。
+            在翻译系统项目中积累了分布式架构、异步任务处理、多端协同的实战经验。
+            技术栈覆盖 Python（Flask）、Java（Spring Boot）、Vue 3、React Native（Expo），
+            以及 MySQL、Redis、MinIO 等常用中间件。
+            对技术有热情，善于学习和总结，追求代码质量与用户体验的平衡。
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="resume-actions">
+      <a href="#contact" class="btn btn-primary">联系我获取 PDF 简历</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Contact ===== -->
+<section class="section section-alt" id="contact">
+  <div class="container">
+    <div class="section-header">
+      <h2>联系我</h2>
+      <div class="section-divider"></div>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-item">
+        <div class="contact-icon">✉️</div>
+        <h4>邮箱</h4>
+        <a href="mailto:1057498465@qq.com">1057498465@qq.com</a>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">🐙</div>
+        <h4>GitHub</h4>
+        <a href="https://github.com/zhangqiling1111/translate" target="_blank" rel="noopener">zhangqiling1111</a>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">🎓</div>
+        <h4>学校</h4>
+        <p>桂林电子科技大学</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer class="footer">
+  <p>© 2026 黄宽 · 个人作品集 · 使用 HTML/CSS/JS 构建</p>
+</footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
